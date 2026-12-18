@@ -23,6 +23,7 @@ a = b*log10(x);
 
 //if T init is zero then it takes everythhing in 32 bit, so you will need long long for 10**9 stuffs
 
+// If there is Fractions always check if it get divided zero or not
 ```
 
 ## Important Conceptual Problems
